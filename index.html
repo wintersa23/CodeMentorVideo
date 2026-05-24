@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neural Voice Visualizer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="overlay">
+        <h1>Neural Voice Visualizer</h1>
+        <p>Нейросетевая визуализация, реагирующая на ваш голос</p>
+        <button id="startBtn">🎤 Начать</button>
+    </div>
+    <canvas id="canvas"></canvas>
+    <div id="info-panel">
+        <div id="volume-meter">
+            <span>Громкость:</span>
+            <div id="volume-bar-container">
+                <div id="volume-bar"></div>
+            </div>
+        </div>
+        <div id="freq-info">Частота: <span id="freq-value">0</span> Hz</div>
+    </div>
+    <script src="audio.js"></script>
+    <script src="neural-network.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
